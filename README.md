@@ -3,8 +3,8 @@
 | Champ | À compléter |
 |---|---|
 | Nom et prénom | Ndeye Marieme SY |
-| Matricule |DITI5 |
-| Cluster utilisé | Rancher Desktop / Docker Desktop |
+| Matricule |DITI5-23-1549 |
+| Cluster utilisé | Docker Desktop |
 | Empreinte n° 1 (début) | |
 | Empreinte n° 2 (après reconstruction) | |
 
