@@ -1,0 +1,9 @@
+matricule  : 231549
+empreinte  : n° 1
+date (UTC) : 2026-12-23 20:00:03
+machine    : DESKTOP-80AHU49 — Linux 6.6.87.2-microsoft-standard-WSL2
+contexte   : docker-desktop
+namespace  : ex-231549 (uid c5fd218e-08e0-41f1-b1c5-35e64284a5cf)
+nœuds      : docker-desktop=192.168.65.3 uid=2c5c93b1-36ec-444f-aac5-a7ff3b795391 créé=2026-11-12T13:05:18Z 
+kubelet    : v1.36.1
+EMPREINTE  : d07921cd1bc3
