@@ -3,9 +3,9 @@
 | Champ | À compléter |
 |---|---|
 | Nom et prénom | Ndeye Marieme SY |
-| Matricule |DITI5-23-1549 |
+| Matricule |23-1549 |
 | Cluster utilisé | Docker Desktop |
-| Empreinte n° 1 (début) | |
+| Empreinte n° 1 (début) |d07921dc1bc3|
 | Empreinte n° 2 (après reconstruction) | |
 
 > Le sujet complet (consignes, exercices, barème) est fourni par l'enseignant.
